@@ -1,4 +1,3 @@
-
 /* ملف الأبحاث: لإضافة بحث جديد انسخ أي بلوك من { لحد }, والصقه بعده وعدّل عليه.
    category: biomechanics | physiology | strength | nutrition | injuries
    source: رابط أو DOI. انقل بيانات البحث من المصدر الأصلي وراجعها. */
